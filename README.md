@@ -242,7 +242,17 @@ The following list compiles active open-source algorithmic trading frameworks, v
 
 ---
 
-### 15. [TA-Lib (Python)](https://github.com/TA-Lib/ta-lib-python) [![GitHub_Stars](https://img.shields.io/github/stars/TA-Lib/ta-lib-python?style=social&color=white)](https://github.com/TA-Lib/ta-lib-python/stargazers)
+### 15. [QuantDinger](https://github.com/OpenByteInc/QuantDinger) [![GitHub_Stars](https://img.shields.io/github/stars/OpenByteInc/QuantDinger?style=social&color=white)](https://github.com/OpenByteInc/QuantDinger/stargazers)
+- **Repository**: [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger)
+- **License**: Apache-2.0 | **Language**: Python
+- **Focus**: Strategy backtesting and paper trading
+- **Key Capabilities**:
+  - Compare Python strategy runs against their saved parameters and trading cost assumptions.
+  - Monitor simulated orders, fills and positions in a self-hosted workspace.
+
+---
+
+### 16. [TA-Lib (Python)](https://github.com/TA-Lib/ta-lib-python) [![GitHub_Stars](https://img.shields.io/github/stars/TA-Lib/ta-lib-python?style=social&color=white)](https://github.com/TA-Lib/ta-lib-python/stargazers)
 - **Repository**: [TA-Lib/ta-lib-python](https://github.com/TA-Lib/ta-lib-python)
 - **License**: BSD | **Language**: C / Cython / Python
 - **Focus**: C-Accelerated Technical Analysis Indicator Library
@@ -253,7 +263,7 @@ The following list compiles active open-source algorithmic trading frameworks, v
 
 ---
 
-### 16. [VectorBT](https://github.com/polakowo/vectorbt) [![GitHub_Stars](https://img.shields.io/github/stars/polakowo/vectorbt?style=social&color=white)](https://github.com/polakowo/vectorbt/stargazers)
+### 17. [VectorBT](https://github.com/polakowo/vectorbt) [![GitHub_Stars](https://img.shields.io/github/stars/polakowo/vectorbt?style=social&color=white)](https://github.com/polakowo/vectorbt/stargazers)
 - **Repository**: [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
 - **License**: Apache-2.0 | **Language**: Python
 - **Focus**: Ultra-Fast Vectorized Backtesting & Optimization
@@ -264,7 +274,7 @@ The following list compiles active open-source algorithmic trading frameworks, v
 
 ---
 
-### 17. [Backtesting.py](https://github.com/kernc/backtesting.py) [![GitHub_Stars](https://img.shields.io/github/stars/kernc/backtesting.py?style=social&color=white)](https://github.com/kernc/backtesting.py/stargazers)
+### 18. [Backtesting.py](https://github.com/kernc/backtesting.py) [![GitHub_Stars](https://img.shields.io/github/stars/kernc/backtesting.py?style=social&color=white)](https://github.com/kernc/backtesting.py/stargazers)
 - **Repository**: [kernc/backtesting.py](https://github.com/kernc/backtesting.py)
 - **License**: AGPL-3.0 | **Language**: Python
 - **Focus**: Lightweight Backtesting & Strategy Optimization
@@ -275,7 +285,7 @@ The following list compiles active open-source algorithmic trading frameworks, v
 
 ---
 
-### 18. [Jesse](https://github.com/jesse-ai/jesse) [![GitHub_Stars](https://img.shields.io/github/stars/jesse-ai/jesse?style=social&color=white)](https://github.com/jesse-ai/jesse/stargazers)
+### 19. [Jesse](https://github.com/jesse-ai/jesse) [![GitHub_Stars](https://img.shields.io/github/stars/jesse-ai/jesse?style=social&color=white)](https://github.com/jesse-ai/jesse/stargazers)
 - **Repository**: [jesse-ai/jesse](https://github.com/jesse-ai/jesse)
 - **License**: MIT | **Language**: Python
 - **Focus**: Modern Advanced Crypto Trading Framework
@@ -286,7 +296,7 @@ The following list compiles active open-source algorithmic trading frameworks, v
 
 ---
 
-### 19. [Superalgos](https://github.com/Superalgos/Superalgos) [![GitHub_Stars](https://img.shields.io/github/stars/Superalgos/Superalgos?style=social&color=white)](https://github.com/Superalgos/Superalgos/stargazers)
+### 20. [Superalgos](https://github.com/Superalgos/Superalgos) [![GitHub_Stars](https://img.shields.io/github/stars/Superalgos/Superalgos?style=social&color=white)](https://github.com/Superalgos/Superalgos/stargazers)
 - **Repository**: [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos)
 - **License**: Apache-2.0 | **Language**: JavaScript / Node.js
 - **Focus**: Open-Source Visual Trading Automation Infrastructure
@@ -296,7 +306,7 @@ The following list compiles active open-source algorithmic trading frameworks, v
 
 ---
 
-### 20. [Barter-rs](https://github.com/barter-rs/barter-rs) [![GitHub_Stars](https://img.shields.io/github/stars/barter-rs/barter-rs?style=social&color=white)](https://github.com/barter-rs/barter-rs/stargazers)
+### 21. [Barter-rs](https://github.com/barter-rs/barter-rs) [![GitHub_Stars](https://img.shields.io/github/stars/barter-rs/barter-rs?style=social&color=white)](https://github.com/barter-rs/barter-rs/stargazers)
 - **Repository**: [barter-rs/barter-rs](https://github.com/barter-rs/barter-rs)
 - **License**: MIT | **Language**: Rust
 - **Focus**: High-Performance Event-Driven Live Trading & Backtesting
@@ -306,7 +316,7 @@ The following list compiles active open-source algorithmic trading frameworks, v
 
 ---
 
-### 21. [AlphaAgent](https://github.com/kamendula/AlphaAgent) [![GitHub_Stars](https://img.shields.io/github/stars/kamendula/AlphaAgent?style=social&color=white)](https://github.com/kamendula/AlphaAgent/stargazers)
+### 22. [AlphaAgent](https://github.com/kamendula/AlphaAgent) [![GitHub_Stars](https://img.shields.io/github/stars/kamendula/AlphaAgent?style=social&color=white)](https://github.com/kamendula/AlphaAgent/stargazers)
 - **Repository**: [kamendula/AlphaAgent](https://github.com/kamendula/AlphaAgent)
 - **License**: Open-Source | **Language**: Python
 - **Focus**: Leakage-Aware Point-in-Time LLM Trading Agent
